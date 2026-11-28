@@ -8,24 +8,25 @@ export const activities = [
 ]
 
 export const events = [
-  { id: 1, title: 'Geological Mapping Field Day', date: '2026-12-12', time: '08:00', venue: 'MUST Campus & Field Site', category: 'Field Trip', status: 'Upcoming', image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85', description: 'A hands-on introduction to mapping techniques, compass use and outcrop documentation.' },
-  { id: 2, title: 'GIS for Earth Scientists', date: '2026-12-19', time: '14:00', venue: 'Science Laboratory 4', category: 'Workshop', status: 'Upcoming', image: 'https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1000&q=85', description: 'Practical training in geospatial analysis using open-source mapping software.' },
-  { id: 3, title: 'Student Research Showcase', date: '2026-11-21', time: '10:00', venue: 'Ndata Hall', category: 'Conference', status: 'Completed', image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=85', description: 'Club members presented ongoing research, posters and geological investigations.' },
+  { id: 1, title: 'Geological Mapping Field Day', date: '2026-12-12', time: '08:00', venue: 'MUST Campus & Field Site', category: 'Field Trip', status: 'Upcoming', image: '/images/malawi-field-1.jpg', description: 'A hands-on introduction to mapping techniques, compass use and outcrop documentation.' },
+  { id: 2, title: 'GIS for Earth Scientists', date: '2026-12-19', time: '14:00', venue: 'Science Laboratory 4', category: 'Workshop', status: 'Upcoming', image: '/images/member-group-1.jpg', description: 'Practical training in geospatial analysis using open-source mapping software.' },
+  { id: 3, title: 'Student Research Showcase', date: '2026-11-21', time: '10:00', venue: 'Ndata Hall', category: 'Conference', status: 'Completed', image: '/images/member-group-2.jpg', description: 'Club members presented ongoing research, posters and geological investigations.' },
 ]
 
 export const projects = [
-  { id: 'qwerty-quarry', title: 'Quarry Geological Investigation', summary: 'Lithological logging and rock strength assessment.', status: 'In progress', image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=85', contributors: ['Geology Team', 'MUST ESC Members'], description: 'A student-led assessment of quarry geology, material variation and engineering applications.' },
-  { id: 'watershed-gis', title: 'Upper Watershed GIS Mapping', summary: 'Mapping drainage, land use and erosion risk.', status: 'In progress', image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85', contributors: ['GIS Team'], description: 'A geospatial project that combines field observations with satellite-derived information.' },
-  { id: 'geological-heritage', title: 'Malawi Geological Heritage', summary: 'Documenting accessible geological heritage sites.', status: 'Planning', image: 'https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=85', contributors: ['Outreach Team'], description: 'A growing catalogue of notable landscapes, rock exposures and educational destinations.' },
+  { id: 'qwerty-quarry', title: 'Quarry Geological Investigation', summary: 'Lithological logging and rock strength assessment.', status: 'In progress', image: '/images/malawi-field-1.jpg', contributors: ['Geology Team', 'MUST ESC Members'], description: 'A student-led assessment of quarry geology, material variation and engineering applications.' },
+  { id: 'watershed-gis', title: 'Upper Watershed GIS Mapping', summary: 'Mapping drainage, land use and erosion risk.', status: 'In progress', image: '/images/malawi-field-2.jpg', contributors: ['GIS Team'], description: 'A geospatial project that combines field observations with satellite-derived information.' },
+  { id: 'geological-heritage', title: 'Malawi Geological Heritage', summary: 'Documenting accessible geological heritage sites.', status: 'Planning', image: '/images/member-group-5.jpg', contributors: ['Outreach Team'], description: 'A growing catalogue of notable landscapes, rock exposures and educational destinations.' },
 ]
 
 export const gallery = [
-  { category: 'Field Trips', title: 'Regional geological fieldwork', image: 'https://images.unsplash.com/photo-1458668383970-8ddd3927deed?auto=format&fit=crop&w=900&q=85' },
-  { category: 'Minerals & Rocks', title: 'Mineral specimen study', image: 'https://images.unsplash.com/photo-1565619624098-cd6a0e14d0ad?auto=format&fit=crop&w=900&q=85' },
-  { category: 'Workshops', title: 'Geospatial skills workshop', image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=85' },
-  { category: 'Club Meetings', title: 'Executive planning meeting', image: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=85' },
-  { category: 'Geological Sites', title: 'Exploring exposed formations', image: 'https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=85' },
-  { category: 'Community Outreach', title: 'Environmental awareness', image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=85' },
+  { category: 'Geological Sites', title: 'MUST ESC geological fieldwork', image: '/images/malawi-field-1.jpg' },
+  { category: 'Field Trips', title: 'Malawi field excursion', image: '/images/malawi-field-2.jpg' },
+  { category: 'Club Meetings', title: 'MUST ESC members together', image: '/images/member-group-1.jpg' },
+  { category: 'Workshops', title: 'MUST ESC workshop group', image: '/images/member-group-2.jpg' },
+  { category: 'Community Outreach', title: 'MUST ESC community activity', image: '/images/member-group-3.jpg' },
+  { category: 'Field Trips', title: 'MUST ESC field team', image: '/images/member-group-4.jpg' },
+  { category: 'Club Meetings', title: 'MUST ESC society members', image: '/images/member-group-5.jpg' },
 ]
 
 export const resources = [

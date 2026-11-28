@@ -56,7 +56,7 @@ Add storage policies for authenticated administrator uploads in the Supabase Sto
 
 - Club history and executive biographies in `src/App.jsx`
 - Club data in `src/data.js`
-- External photographs use Unsplash URLs and can be replaced with official club images
+- Official Malawi field and member photographs are stored in `public/images`
 - Contact details and social media links in `src/App.jsx`
 
 ## Build

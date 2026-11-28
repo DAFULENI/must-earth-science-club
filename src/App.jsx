@@ -11,6 +11,15 @@ import './App.css'
 
 const iconMap = { mountain: Mountain, gem: Gem, leaf: Leaf, map: Map, pickaxe: Pickaxe, briefcase: Briefcase }
 const copyrightYear = '2026'
+const heroImages = [
+  '/images/malawi-field-1.jpg',
+  '/images/malawi-field-2.jpg',
+  '/images/member-group-1.jpg',
+  '/images/member-group-2.jpg',
+  '/images/member-group-3.jpg',
+  '/images/member-group-4.jpg',
+  '/images/member-group-5.jpg',
+]
 
 function PageMeta({ title, description }) {
   useEffect(() => {
@@ -70,10 +79,19 @@ function SectionHeading({ eyebrow, title, text, align = 'left' }) {
 }
 
 function Home() {
+  const [heroIndex, setHeroIndex] = useState(0)
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setHeroIndex((current) => (current + 1) % heroImages.length)
+    }, 5500)
+    return () => window.clearInterval(timer)
+  }, [])
+
   return (
     <>
       <PageMeta title="Home" description="MUST Earth Science Club connects students with geology, fieldwork, research and professional opportunities." />
-      <section className="hero">
+      <section className="hero" style={{ backgroundImage: `url("${heroImages[heroIndex]}")` }}>
         <div className="hero-overlay" />
         <div className="container hero-content">
           <div className="hero-copy">
@@ -89,7 +107,7 @@ function Home() {
 
       <section className="welcome section">
         <div className="container welcome-grid">
-          <div className="welcome-image"><img src="https://images.unsplash.com/photo-1458668383970-8ddd3927deed?auto=format&fit=crop&w=1100&q=85" alt="Rocky mountain landscape" /><div className="image-note"><strong>Field-led learning</strong><span>At the heart of Earth Science</span></div></div>
+          <div className="welcome-image"><img src="/images/malawi-field-1.jpg" alt="MUST ESC members at a Malawi geological outcrop" /><div className="image-note"><strong>Field-led learning</strong><span>At the heart of Earth Science</span></div></div>
           <div className="welcome-copy"><SectionHeading eyebrow="Welcome to MUST ESC" title="A community for curious minds" text="MUST ESC is a student society for learners passionate about geology, mineral resources, environmental sustainability and geoscientific research." /><p>Through fieldwork, laboratory activities, workshops and professional events, members build practical knowledge and lifelong connections.</p><Link className="text-link" to="/about">Discover our story <ChevronRight /></Link></div>
         </div>
       </section>
@@ -153,7 +171,7 @@ function Gallery() {
   const [selected, setSelected] = useState(null)
   const categories = ['All', ...new Set(gallery.map((item) => item.category))]
   const visible = category === 'All' ? gallery : gallery.filter((item) => item.category === category)
-  return <><PageMeta title="Gallery" description="View photographs from MUST ESC fieldwork, workshops and club activities." /><PageHero eyebrow="Moments from the club" title="Photo Gallery" text="Fieldwork, study sessions, professional events and community outreach." /><section className="section"><div className="container"><div className="filter-row">{categories.map((item) => <button className={category === item ? 'active' : ''} onClick={() => setCategory(item)} key={item}>{item}</button>)}</div><div className="gallery-grid">{visible.map((photo) => <button className="gallery-item" onClick={() => setSelected(photo)} key={photo.title}><img src={photo.image} alt={photo.title} /><span>{photo.title}<small>{photo.category}</small></span></button>)}</div></div></section>{selected && <div className="lightbox" role="dialog" aria-modal="true" aria-label={selected.title} onClick={() => setSelected(null)}><button aria-label="Close image preview" onClick={() => setSelected(null)}><X /></button><img src={selected.image.replace('w=900', 'w=1600')} alt={selected.title} /><p>{selected.title}</p></div>}</>
+  return <><PageMeta title="Gallery" description="View photographs from MUST ESC fieldwork, workshops and club activities." /><PageHero eyebrow="Moments from the club" title="Photo Gallery" text="Fieldwork, study sessions, professional events and community outreach." /><section className="section"><div className="container"><div className="filter-row">{categories.map((item) => <button className={category === item ? 'active' : ''} onClick={() => setCategory(item)} key={item}>{item}</button>)}</div><div className="gallery-grid">{visible.map((photo) => <button className="gallery-item" onClick={() => setSelected(photo)} key={photo.title}><img src={photo.image} alt={photo.title} /><span>{photo.title}<small>{photo.category}</small></span></button>)}</div></div></section>{selected && <div className="lightbox" role="dialog" aria-modal="true" aria-label={selected.title} onClick={() => setSelected(null)}><button aria-label="Close image preview" onClick={() => setSelected(null)}><X /></button><img src={selected.image} alt={selected.title} /><p>{selected.title}</p></div>}</>
 }
 
 function Resources() {
