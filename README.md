@@ -66,4 +66,12 @@ npm run build
 npm run preview
 ```
 
-The `dist` directory can be deployed to Netlify, Vercel or another static host. Configure SPA rewrites to `index.html`.
+## Free public hosting
+
+The GitHub Actions workflow deploys the site to GitHub Pages when changes are pushed to `main`.
+
+1. In the repository settings, open **Pages** and set the build source to **GitHub Actions**.
+2. Push to `main` or run the **Deploy website to GitHub Pages** workflow manually.
+3. The public URL is `https://dafuleni.github.io/must-earth-science-club/`.
+
+The site includes search metadata for “mustescsociety,” but search engines control when pages appear in results. Search Console verification and requesting indexing can help discovery; they do not guarantee ranking or timing.
