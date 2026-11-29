@@ -108,3 +108,33 @@
 @media (max-width: 700px) {
   .container,.nav-shell{width:min(100% - 32px,1180px)}.section{padding:64px 0}.site-header{height:68px}.nav-links{top:68px}.hero{min-height:590px}.hero h1{font-size:48px}.hero-tagline{font-size:18px!important}.hero-actions{flex-direction:column}.hero-actions .button{width:100%}.welcome-grid,.two-column,.mission-grid,.constitution-grid,.membership-grid,.contact-grid,.detail-layout{grid-template-columns:1fr}.welcome-image img{height:330px}.image-note{right:10px}.activities-grid,.event-grid,.project-grid,.project-list-grid,.leader-grid,.activity-page-grid,.values-grid,.preview-grid,.gallery-grid{grid-template-columns:1fr}.gallery-grid{gap:8px}.project-card img{height:260px}.membership-banner-inner{min-height:320px;flex-direction:column;align-items:flex-start;justify-content:center}.membership-banner h2{font-size:34px}.footer-grid{grid-template-columns:1fr;gap:24px}.footer-bottom{height:auto;padding:18px 0;gap:8px;flex-direction:column;align-items:flex-start}.page-hero{min-height:280px}.page-hero h1{font-size:42px}.heading-row{align-items:flex-start}.mission-grid article{padding:24px}.activity-large{padding:22px}.event-list-card{grid-template-columns:1fr}.event-list-card>img{width:100%;height:220px}.event-list-card .button{grid-column:auto}.form-grid{grid-template-columns:1fr}.resource-toolbar{flex-direction:column}.resource-toolbar select{height:48px}.resource-list article{grid-template-columns:54px 1fr}.resource-list .button{grid-column:2}.detail-layout>img{height:320px}.dashboard{grid-template-columns:1fr}.dashboard aside{display:none}.dashboard main{padding:22px}.dashboard-grid{grid-template-columns:1fr 1fr}.dashboard-heading{align-items:flex-start}.lightbox{padding:20px}.gallery-item{height:280px}
 }
+
+@media (max-width: 700px) {
+  .section{padding:56px 0}
+  .heading-row{flex-wrap:wrap;gap:16px}
+  .membership-grid,.contact-grid{gap:32px}
+  .form-card,.success-card{padding:24px}
+  .activity-large{gap:14px;padding:18px}
+  .event-list-card{gap:16px}
+  .menu-button{width:44px;height:44px;place-items:center}
+  .filter-row button{min-height:44px}
+  .social-row a{width:44px;height:44px}
+  .dashboard aside{display:flex;flex-direction:column;gap:12px}
+  .dashboard aside nav{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+  .dashboard aside nav a{padding:10px}
+  .dashboard aside>button{position:static;width:auto;align-self:flex-start;margin-top:4px}
+  .dashboard main{padding:22px 16px}
+  .dashboard-heading{flex-wrap:wrap;gap:10px}
+  .lightbox{padding:16px}
+  .lightbox img{max-width:100%}
+}
+
+@media (max-width: 380px) {
+  .container,.nav-shell{width:calc(100% - 28px)}
+  .hero{min-height:560px}
+  .hero h1{font-size:42px}
+  .page-hero h1{font-size:38px}
+  .form-card{padding:20px}
+  .mission-grid article,.constitution-grid article{padding:20px}
+  .leader-card{padding:22px}
+}
